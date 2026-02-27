@@ -1,7 +1,7 @@
 <!-- Header -->
 <div align="center">
   <h1>hey, i'm shauraya 👋</h1>
-  <p><b>CS @ University of Waterloo &nbsp;·&nbsp; AI Support Engineer @ Windscribe &nbsp;·&nbsp; based in Toronto</b></p>
+  <p><b>CS @ University of Waterloo &nbsp;·&nbsp; AI Support Engineer @ Windscribe &nbsp;·&nbsp; Based in Toronto</b></p>
   <a href="https://www.shauraya.ca">🌐 portfolio</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/shauraya-mohan/">💼 linkedin</a>
 </div>
@@ -36,7 +36,16 @@ currently:  shipping @ Windscribe  |  studying CS & AI  | building cool shit
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-FF4438?style=flat-square&logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=flat-square&logo=twilio&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
 ---
 
 
