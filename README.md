@@ -1,7 +1,7 @@
 <!-- Header -->
 <div align="center">
   <h1>hey, i'm shauraya 👋</h1>
-  <p><b>CS @ University of Waterloo &nbsp;·&nbsp; AI Support Engineer @ Windscribe &nbsp;·&nbsp; Based in Toronto</b></p>
+  <p><b>CS @ University of Waterloo &nbsp;·&nbsp; AI Engineer @ Windscribe &nbsp;·&nbsp; Based in Toronto</b></p>
   <a href="https://www.shauraya.ca">🌐 portfolio</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/shauraya-mohan/">💼 linkedin</a>
 </div>
