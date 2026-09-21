@@ -20,10 +20,10 @@ currently:  shipping @ Windscribe  |  studying CS & AI  |  building cool shit
 
 | project | what it is |
 |--------|-----------|
+| [**Aftershock**](https://github.com/CalvinDobbs/aftershock) | Hack the North 2026 — autonomous QA & repair for every commit. push a branch and six agents drive real browsers at your preview, reproduce what actually broke, write the patch and open the PR. no test suite, no selectors. browserbase + stagehand + openai |
 | [**MOGR**](https://github.com/shauraya-mohan/mogr) | AI grooming coach — one selfie into a full skin, hair, facial-hair & wardrobe breakdown + outfit recs. next.js + supabase with four gpt-vision pipelines ([live](https://trymogr.vercel.app/)) |
 | [**muse-sketch-studio**](https://github.com/shauraya-mohan/muse-sketch-studio) | 🏆 Replicate Hackathon Winner — end-to-end AI system for generative fashion sketching |
 | [**Kitchen Copilot**](https://github.com/shauraya-mohan/Swiggy-MCP) | voice AI agent that orders food, groceries & tables hands-free over Swiggy's MCP — WebRTC + OpenAI Realtime |
-| [**Communify**](https://github.com/shauraya-mohan/uofthacks-13) | UofTHacks 13 — a real-time community platform built under 24hrs |
 
 ---
 
